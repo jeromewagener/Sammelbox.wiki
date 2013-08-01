@@ -1,4 +1,4 @@
-Setting up your development environment is quite easy. For the moment, lets assume that you use Eclipse.
+Setting up your development environment is quite easy. For the moment, lets assume that you use Eclipse, but without the eGit plugin.
 
 * Create a new folder for your developments: `mkdir Sammelbox`
 
