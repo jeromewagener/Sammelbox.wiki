@@ -7,7 +7,7 @@ Setting up your development environment is quite easy. For the moment, lets assu
 `cd Sammelbox` `git clone https://github.com/jeromewagener/collector-desktop.git`
 
 * Start up Eclipse, and create your workspace inside the previously created folder
-    * Create a new empty project. _(You can also name it Sammelbox)_
+    * Create a new empty Java project. _(You can also name it Sammelbox)_
     * Right click onto the empty project and click "Import...". Then goto General -> File System
     * Browse to the sub-folder which contains the source folders _(src, res, lib, ...)_
     * Check all folders to be imported
