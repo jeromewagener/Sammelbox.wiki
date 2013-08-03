@@ -13,9 +13,9 @@ Setting up your development environment is quite easy. For the moment, lets assu
     * Check all folders to be imported
     * Click the **Advanced** button and select "Create links in workspace" as well as "Create virtual folders" checkbox 
     * Click Finish
-    * Now you just need to adapt your BuildPath. From the lib folder select the SWT library for your platform as well as all the other libraries in the folder.
+    * Now you just need to adapt your BuildPath. From the lib folder select the SWT library for your platform as well as all the other libraries in the folder. 
+    * In some cases it might be necessary to include the 'res' folder as source folder such that it is exported into the jar. Otherwise essential resources will be missing. (Only necessary if you don't use the ant file to build)
     * Depending on your configuration, it might be necessary to run the main target of the ant build.xml file
-    * In some cases it might be necessary to include the 'res' folder as source folder such that it is exported into the jar. Otherwise essential resources will be missing.
 
 All code that is now modified through Eclipse is automatically stored in the separate code folder. If you performed the git clone from above, then the code folder is inside collector-desktop. If you want to commit a change, you can just use `git commit -m "my message` to commit to your local repository as well as `git `git push origin master --force` to push it to the origin.
 
