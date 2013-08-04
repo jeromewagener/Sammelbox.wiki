@@ -4,7 +4,7 @@ Setting up your development environment is quite easy. For the moment, lets assu
 
 * Begin with a checkout of the project from within the previously created folder: 
 
-`cd Sammelbox` `git clone https://github.com/jeromewagener/collector-desktop.git`
+`cd Sammelbox` `git clone https://github.com/jeromewagener/sammelbox.git`
 
 * Start up Eclipse, and create your workspace inside the previously created folder
     * Create a new empty Java project. _(You can also name it Sammelbox)_
