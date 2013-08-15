@@ -1,1 +1,1 @@
-Welcome to the collector-desktop wiki!
+Welcome to the Sammelbox wiki!
