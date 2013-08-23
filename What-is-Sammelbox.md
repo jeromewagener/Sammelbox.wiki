@@ -10,6 +10,7 @@ Sammelbox is a free and open-source collection manager with a strong focus on si
 * Import & export of your collections
 * Platform independent through the use of Java
 
-## Screenshots
-Please visit http://sammelbox.org/ for screenshots!
+## Screenshots:
 <img src="http://jeromewagener.com/sammelbox/images/main.png" alt="Sammelbox Logo" height="500">
+
+Please visit http://sammelbox.org/ for additional screenshots!
