@@ -1,7 +1,9 @@
-Do you want to report a bug or suggest a feature / improvement?
+Do you want to:
+* report a bug?
+* suggest a feature?
+* ask us for an improvement?
+* tell us something else?
 
-In this case, feel free to send bug descriptions detailing your problem (including steps on how to reproduce, screenshots...) to the email address below. If you would like to suggest a new feature or an improvement, use this address too.
+In this case, feel free to use the [GitHub-Issue-Tracker](https://github.com/jeromewagener/Sammelbox/issues) or send us an email to the following address:
 
 <img src="http://sammelbox.org/images/contactmail.png" alt="Sammelbox Logo" height="50">
-
-Alternatively, you are also welcomed to directly create a ticket via our GitHub issue tracker.
