@@ -1,3 +1,5 @@
+# Sammelbox Wiki
+
 <img src="https://raw.github.com/jeromewagener/Sammelbox/master/Sammelbox-Desktop/res/graphics/logo.png" alt="Sammelbox Logo" height="250">
 
 ***
