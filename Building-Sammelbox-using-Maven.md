@@ -3,7 +3,7 @@ The following page describes how to build Sammelbox using Maven. If you don't ha
 If you haven’t cloned the project yet, clone it now using the following command:
 > git clone https://github.com/jeromewagener/Sammelbox.git
 
-After the project has been cloned, change into the Sammelbox-Desktop folder and run the standard Maven build command Sammelbox
+After the project has been cloned, change into the Sammelbox-Desktop folder and run the standard Maven build command:
 `cd Sammelbox-Desktop`
 `mvn clean install`
 
