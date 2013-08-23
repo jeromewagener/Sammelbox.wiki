@@ -9,7 +9,7 @@
 ### Using Sammelbox
 * [[What is Sammelbox]]
 * [[Sammelbox FAQ]]
-* [[Reporting problems and issues]]
+* [[Reporting Problems & Issues]]
 * [[Troubleshooting]]
 
 ***
