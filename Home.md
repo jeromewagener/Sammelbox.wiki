@@ -2,7 +2,7 @@
 
 ***
 
-<img src="https://raw.github.com/jeromewagener/Sammelbox/master/Sammelbox-Desktop/res/graphics/logo.png" alt="Sammelbox Logo" height="250">
+<img src="http://jeromewagener.com/sammelbox/images/header.png" alt="Sammelbox Logo" height="250">
 
 ***
 
