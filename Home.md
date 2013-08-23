@@ -19,5 +19,5 @@
 * [[How can I contribute?]]
 * [[Git for Sammelbox in 5 Minutes]]
 * [[Building Sammelbox using Maven]]
-* [[Setting up your IDE (Eclipse...)]]
+* [[Setting up your IDE]]
 * [[Sammelbox Codebase & Architecture]]
