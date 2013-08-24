@@ -9,7 +9,7 @@ After the project has been cloned, change into the Sammelbox-Desktop folder and 
 `cd Sammelbox-Desktop`
 `mvn eclipse:eclipse`
 
-This command will download all required dependencies and generate all project files needed by Eclipse. Afterwards, you can import the project as a standard Eclipse project. However, depending on your Eclipse environment, the following error messages might appear:
+This command will download all required dependencies and generate all project files needed by Eclipse. Afterwards, you can import the project as a standard Eclipse project. However, depending on your Eclipse environment, the following error messages might appear in the error log after importing:
 > Unbound classpath variable: 'M2_REPO/...' in project 'Sammelbox-Desktop' ...
 
 In this case, it is necessary to define a classpath variable that points to your local Maven repository.
