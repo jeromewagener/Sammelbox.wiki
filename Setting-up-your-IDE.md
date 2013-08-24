@@ -17,7 +17,7 @@ Use Properties >> Java Build Path >> Libraries >> Add Variable... *(Button)* >> 
 
 Your local Maven repository is normally located under:
 * **Linux** `~/.m2`
-* **Windows** `C:\Documents and Settings\${your-username}\.m2`
+* **Windows** `C:\Documents and Settings\${your-username}\.m2` or `C:\Users\${your-username}\.m2`
 
 ***
 
