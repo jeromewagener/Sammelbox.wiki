@@ -16,8 +16,8 @@ In this case, it is necessary to define a classpath variable that points to your
 Use Properties >> Java Build Path >> Libraries >> Add Variable... *(Button)* >> Configure Variables... *(Button)* >> New... *(Button)* to define a new variable named **M2_REPO** which points to your local repository!
 
 Your local Maven repository is normally located under:
-* **Linux** `~/.m2`
-* **Windows** `C:\Documents and Settings\${your-username}\.m2` or `C:\Users\${your-username}\.m2`
+* **Linux** `~/.m2/repository`
+* **Windows** `C:\Documents and Settings\${your-username}\.m2\repository` or `C:\Users\${your-username}\.m2\repository`
 
 ***
 
