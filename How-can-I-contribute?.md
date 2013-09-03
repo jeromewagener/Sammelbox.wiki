@@ -1,6 +1,6 @@
 If you would like to contribute to this project, we suggest to follow the procedure below:
 * **Select** or **create** a **ticket** related to your planned contribution
-* Just **leave a small comment** on the ticket that you are planning to resolve the ticket by submitting a pull request. Additional details such are welcomed :-)
+* Just **leave a small comment** on the ticket that you are planning to resolve the ticket by submitting a pull request. Additional details are welcomed :-)
 * **Fork** the project
 * Code your contribution
 * *[Optionally] Add some unit tests*
