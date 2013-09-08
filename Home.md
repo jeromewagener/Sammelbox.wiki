@@ -21,6 +21,3 @@
 * [[Building Sammelbox using Maven]]
 * [[Setting up your IDE]]
 * [[Sammelbox Codebase & Architecture]]
-
-### Other Links
-* [[Upgrading from Alpha 1.0 to Beta 1.0]]
