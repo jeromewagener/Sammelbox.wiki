@@ -26,6 +26,8 @@ Finally, in order to feed sonar with information about your local Sammelbox repo
 
 After Maven is finished, just refresh your browser window. That's it! :-)
 
+**PLEASE NOTE:** If you want to use the same Quality Profile than we do, then please use the rule set located in the project's root directory. The file is fittingly named "rules.csv"
+
 In order to properly shutdown SonarQube you will need to run:
 * **Linux** `./${your_extraction_folder}/sonar-3.7/bin/linux-x86-64/sonar.sh stop`
 * **Windows** `${your_extraction_folder}/sonar-3.7/bin/windows-x86-64/StopNTService.bat`
