@@ -1,6 +1,6 @@
 ***
 #Contributors 
-If you want to contribute please read this [page]( https://github.com/jeromewagener/Sammelbox/wiki/How-can-I-contribute%3F) first!
+If you want to contribute please read [[How-can-I-contribute?]] first!
 
 #Download Git Client
 > Git is a free and open source distributed version control system (VCS) designed to handle everything from small to very large projects with speed and efficiency. [Source](http://www.git-scm.com/)
