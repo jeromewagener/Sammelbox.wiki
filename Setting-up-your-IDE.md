@@ -1,15 +1,32 @@
 ***
 
-### Setting up Eclipse
+## Setting up Eclipse
+
+### Clone Sammelbox repository
 
 If you haven’t cloned the project yet, clone it now using the following command:
+
 > git clone https://github.com/jeromewagener/Sammelbox.git
 
-After the project has been cloned, change into the Sammelbox-Desktop folder and run the corresponding Maven command:
-`cd Sammelbox-Desktop`
-`mvn eclipse:eclipse`
+### Generate eclipse project files
 
-This command will download all required dependencies and generate all project files needed by Eclipse. Afterwards, you can import the project as a standard Eclipse project. However, depending on your Eclipse environment, the following error messages might appear in the error log after importing:
+After the project has been cloned, change into the Sammelbox-Desktop folder
+> cd Sammelbox-Desktop
+
+and run the corresponding Maven command:
+> mvn eclipse:eclipse
+
+This command will download all required dependencies and generate all project files needed by Eclipse. 
+
+### Import project into eclipse
+
+Afterwards, you can import the project as a standard Eclipse project:
+* Start Eclipse, create a new workspace, and go to the "File menu" and select "Import..."
+* Inside the "Import" dialog select "Existing Projects into Workspace"
+* Eclipse should recognize the project if you select the root directory *(i.e. Sammelbox)*. If not, browse to the directory which contains the .project and .classpath files. In both cases, click "OK" to proceed
+* Click "Finish" and you're done. **DO NOT check the "copy projects into workspace checkbox!** Copying the project into the workspace would only copy the `Sammelbox-Desktop` folder and not the .git folder which is a level higher, thus 
+
+However, depending on your Eclipse environment, the following error messages might appear in the error log after importing:
 > Unbound classpath variable: 'M2_REPO/...' in project 'Sammelbox-Desktop' ...
 
 In this case, it is necessary to define a classpath variable that points to your local Maven repository.
@@ -19,6 +36,7 @@ Your local Maven repository is normally located under:
 * **Linux** `~/.m2/repository`
 * **Windows** `C:\Documents and Settings\${your-username}\.m2\repository` or `C:\Users\${your-username}\.m2\repository`
 
+### Configure git support (Optional)
 A handy feature while developing is seeing changes from within eclipse using the egit plugin: 
 
 > If you are using git from an external tool or the commandline, you can review your local changes from within eclipse.
@@ -30,13 +48,13 @@ If you can't see any changes, you might have forgotten to import the git folder.
 
 ***
 
-### Setting up IntelliJ
+## Setting up IntelliJ
 
 TODO
 
 ***
 
-### Setting up Netbeans
+## Setting up Netbeans
 
 TODO
 
